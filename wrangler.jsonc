@@ -1,0 +1,36 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "aquila-quizzing",
+  "main": "./src/worker/index.ts",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+
+  // The React SPA built by Vite is served as static assets.
+  // Requests to /api/* always hit the Worker first; everything else falls back
+  // to index.html so client-side routing works.
+  "assets": {
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*"],
+  },
+
+  // D1 database. `database_id` is intentionally omitted: on the first deploy
+  // Wrangler provisions a database named below and binds it. After that, copy
+  // the generated ID here (see README) so migration commands can target it.
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "aquila-quizzing-db",
+      "migrations_dir": "./migrations",
+    },
+  ],
+
+  "vars": {
+    "ENVIRONMENT": "production",
+  },
+
+  "observability": {
+    "enabled": true,
+  },
+
+  "upload_source_maps": true,
+}

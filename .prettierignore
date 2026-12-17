@@ -1,0 +1,7 @@
+dist
+.wrangler
+coverage
+package-lock.json
+worker-configuration.d.ts
+migrations/meta
+LICENSE
