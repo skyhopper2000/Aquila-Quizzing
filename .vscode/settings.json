@@ -1,15 +1,9 @@
 {
-  "editor.defaultFormatter": "esbenp.prettier-vscode",
-  "editor.formatOnSave": true,
-  "editor.codeActionsOnSave": {
-    "source.fixAll.eslint": "explicit"
-  },
   "typescript.tsdk": "node_modules/typescript/lib",
   "files.associations": {
-    "wrangler.json": "jsonc",
     "*.css": "tailwindcss"
   },
-  "tailwindCSS.experimental.configFile": "src/client/index.css",
+  "tailwindCSS.experimental.configFile": "src/styles.css",
   "search.exclude": {
     "worker-configuration.d.ts": true
   }

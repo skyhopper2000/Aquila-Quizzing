@@ -1,4 +1,4 @@
-# Local-only secrets for `npm run dev`. Copy to `.dev.vars` (git-ignored) and fill in.
+# Local-only environment variables and secrets for `npm run dev`.
+# Copy this file to `.dev.vars` (git-ignored) and add NAME=value lines.
 # In production, set secrets with `npx wrangler secret put NAME`
 # or in the Cloudflare dashboard (Worker > Settings > Variables and Secrets).
-# EXAMPLE_API_KEY=

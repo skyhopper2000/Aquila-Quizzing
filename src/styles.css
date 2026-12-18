@@ -1,0 +1,2 @@
+/* Tailwind input file. `npm run build:css` compiles this to public/styles.css. */
+@import 'tailwindcss';
